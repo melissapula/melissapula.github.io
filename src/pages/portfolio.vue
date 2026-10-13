@@ -53,7 +53,7 @@
                 </ProjectCard>
                 <ProjectCard
                     href="https://fourseasonsstudio.com/"
-                    title="Four Seasons Studio"
+                    title="MFP Studios"
                     description="Portfolio and e-commerce site for a fine art studio, featuring original acrylic and oil landscape paintings. Sanity-powered catalog the artist manages independently, with Stripe Checkout and webhook-driven post-purchase email automation."
                     :tags="['Nuxt 4', 'Vue 3', 'Sanity CMS', 'Stripe']"
                     cta-text="Visit Site"
@@ -61,7 +61,7 @@
                     <template #preview>
                         <div class="project-preview fss-preview">
                             <div class="preview-content">
-                                <span class="fss-title">Four Seasons Studio</span>
+                                <span class="fss-title">MFP Studios</span>
                                 <span class="fss-subtitle">Fine Art by Christine</span>
                             </div>
                         </div>
@@ -70,7 +70,7 @@
                 <ProjectCard
                     href="https://vendor-checkout-app.expo.app"
                     title="Vendor Checkout"
-                    description="A multi-tenant inventory and self-checkout web app for art and craft fair vendors, first built for Four Seasons Studio. Prints barcode and QR labels to Avery sheets, auto-applies deals, and takes payment by QR code through each vendor's own Stripe Connect account, or by Venmo, PayPal, Cash App, or cash."
+                    description="A multi-tenant inventory and self-checkout web app for art and craft fair vendors, first built for MFP Studios. Prints barcode and QR labels to Avery sheets, auto-applies deals, and takes payment by QR code through each vendor's own Stripe Connect account, or by Venmo, PayPal, Cash App, or cash."
                     :tags="['Expo', 'React Native Web', 'TypeScript', 'Supabase', 'Stripe Connect']"
                     cta-text="Open App"
                 >

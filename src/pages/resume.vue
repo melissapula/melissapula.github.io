@@ -207,7 +207,7 @@
                 </li>
             </ul>
             <p class="mb-xs">
-                <b>Four Seasons Studio</b> —
+                <b>MFP Studios</b> —
                 <a href="https://fourseasonsstudio.com" target="_blank" rel="noopener">fourseasonsstudio.com</a>
             </p>
             <ul>
