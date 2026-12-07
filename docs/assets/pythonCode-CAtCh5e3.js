@@ -1,4 +1,4 @@
-import{n as e,t}from"./ProjectShell-jsyrR68W.js";import{C as n,S as r,_ as i,a,c as o,d as s,h as c,i as l,m as u,o as d,t as f,u as p,v as m,y as h}from"./index-XFKvEfW3.js";import{t as g}from"./ProjectCard-BuvF2myJ.js";var _=`/assets/calculator-C-5QCe61.png`,v={name:`Calculator`,components:{CodeBlock:e,ProjectShell:t},data(){return{calculator:`from tkinter import *
+import{n as e,t}from"./ProjectShell-ZgOhDzVa.js";import{C as n,S as r,_ as i,a,c as o,d as s,h as c,i as l,m as u,o as d,t as f,u as p,v as m,y as h}from"./index-Lnyb2uY2.js";import{t as g}from"./ProjectCard-BgS19Pbx.js";var _=`/assets/calculator-C-5QCe61.png`,v={name:`Calculator`,components:{CodeBlock:e,ProjectShell:t},data(){return{calculator:`from tkinter import *
 
 class Calculator(Frame):
     def __init__(self):
@@ -2281,7 +2281,7 @@ def tree(t):
     t.penup()
 
 if __name__ == "__main__":
-    main()`}}};function I(e,t,n,r,o,c){let l=i(`CodeBlock`),f=i(`ProjectShell`);return u(),d(f,null,{code:h(()=>[s(l,{code:o.code},null,8,[`code`])]),summary:h(()=>[...t[0]||=[a(`img`,{src:P,class:`img-fluid`,alt:`Generated picture from the Turtle Graphics program`},null,-1),a(`p`,{class:`mt-md`},`This code will create a picture (as shown) using Turtle Graphics.`,-1)]]),_:1})}var L=f(F,[[`render`,I]]),R=`/assets/pygame-C5S-2IfS.png`,z={name:`Pygame`,components:{CodeBlock:e},data(){return{code:`import pygame
+    main()`}}};function I(e,t,n,r,o,c){let l=i(`CodeBlock`),f=i(`ProjectShell`);return u(),d(f,null,{code:h(()=>[s(l,{code:o.code},null,8,[`code`])]),summary:h(()=>[...t[0]||=[a(`img`,{src:P,class:`img-fluid`,alt:`Generated picture from the Turtle Graphics program`},null,-1),a(`p`,{class:`mt-md`},`This code will create a picture (as shown) using Turtle Graphics.`,-1)]]),_:1})}var L=f(F,[[`render`,I]]),R=`/assets/pygame-C5S-2IfS.png`,z={name:`Pygame`,components:{CodeBlock:e,ProjectShell:t},data(){return{code:`import pygame
 import sys
 import random
 
