@@ -82,6 +82,18 @@
             <p class="mb-xs"><b>SOFTWARE ENGINEER, MODERN CLASSROOMS PROJECT (SEPT 2026 - OCT 2026)</b></p>
             <ul>
                 <li>Built interactive, student-facing instructional tools on an Angular frontend.</li>
+                <li>
+                    Added the repo's pre-commit hook and verify-only CI, and maintained the agent skills and PR template
+                    the team's AI coding agents use.
+                </li>
+                <li>
+                    Built five-voice ElevenLabs text-to-speech on Firebase Cloud Functions: a Firestore trigger fans out
+                    synthesis with bounded retries, plus a backfill CLI and an architecture decision record.
+                </li>
+                <li>
+                    Masked student names until display was confirmed, failing closed, and fixed display-name handling
+                    across sign-in and auth triggers.
+                </li>
             </ul>
             <p class="mb-xs"><b>APPLICATION DEVELOPER, TRANSIMPACT (FEB 2020 - AUG 2026)</b></p>
             <ul>
