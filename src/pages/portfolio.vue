@@ -8,8 +8,8 @@
                     secondary-href="https://github.com/melissapula/design-system"
                     secondary-cta-text="View on GitHub"
                     title="MFP Design System"
-                    description="A monorepo of framework-agnostic web components built with Lit and published to npm under @mfp-design-system/*. Token-driven theming via CSS custom properties, Changesets-managed semver releases, full TypeScript types — and consumed live by this portfolio (navbar, footer, buttons, cards, badges, spinner, select, accordion, and the theme switcher above are all from it)."
-                    :tags="['Lit', 'Web Components', 'TypeScript', 'Changesets']"
+                    description="A monorepo of 25 framework-agnostic web components built with Lit and published to npm under @mfp-design-system/*, with generated React wrappers and Angular wrappers that plug into Angular forms. Seven named themes plus a stackable dark mode via CSS custom properties, Changesets-managed semver releases, full TypeScript types — and consumed live by this portfolio (navbar, footer, buttons, cards, badges, inputs, spinner, select, accordion, layout, and the theme switcher above are all from it)."
+                    :tags="['Lit', 'Web Components', 'TypeScript', 'React', 'Angular', 'Changesets']"
                     cta-text="View Live Docs"
                 >
                     <template #preview>
@@ -25,7 +25,7 @@
                     href="https://frulahomes.com"
                     title="Frula Homes"
                     description="A nationwide For Sale By Owner platform with map search, structured offers, buyer/seller messaging, a ZIP-level Market Snapshot from Zillow ZHVI, and a custom Dream Home Finder that match-scores listings to a buyer's wish list."
-                    :tags="['Nuxt 4', 'NestJS', 'Supabase', 'PostGIS', 'Mapbox']"
+                    :tags="['Nuxt 4', 'TypeScript', 'Supabase', 'PostGIS', 'Mapbox']"
                     cta-text="Visit Site"
                 >
                     <template #preview>
@@ -105,8 +105,8 @@
                 <ProjectCard
                     href="https://github.com/melissapula/lessonforge"
                     title="LessonForge"
-                    description="An agentic, spec-driven lesson generator for the Modern Classrooms self-paced, mastery-based instructional model. A LangGraph pipeline drafts a lesson, scores its own work against a rubric, and pauses for the teacher to approve, revise, or reject before anything is finalized."
-                    :tags="['Python', 'LangGraph', 'Anthropic API', 'Pydantic']"
+                    description="An agentic, spec-driven lesson generator for the Modern Classrooms self-paced, mastery-based instructional model. A LangGraph pipeline drafts a lesson, scores its own work against a rubric, and pauses for the teacher to approve, revise, or reject before anything is finalized. A FastAPI backend streams each step to an Angular front end built on the MFP Design System."
+                    :tags="['Python', 'LangGraph', 'Anthropic API', 'FastAPI', 'Angular']"
                     cta-text="View on GitHub"
                 >
                     <template #preview>
