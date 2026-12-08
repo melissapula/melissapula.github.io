@@ -208,13 +208,11 @@
     }
     .project-view {
         background-color: #f0f2f5;
-        padding-top: 56px;
+        padding-top: 16px;
     }
     .back-button {
-        position: fixed;
-        top: calc(var(--site-nav-height, 56px) + 16px);
-        left: 16px;
-        z-index: 100;
+        display: inline-block;
+        margin-left: 16px;
     }
     .back-button::part(button) {
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
