@@ -1,4 +1,4 @@
-import{n as e,t}from"./ProjectShell-BeP1mDOb.js";import{C as n,S as r,_ as i,a,c as o,d as s,h as c,i as l,m as u,o as d,t as f,u as p,v as m,y as h}from"./index-BhQ6RGNQ.js";import{t as g}from"./ProjectCard-1y4tmdQ7.js";var _=`/assets/calculator-C-5QCe61.png`,v={name:`Calculator`,components:{CodeBlock:e,ProjectShell:t},data(){return{calculator:`from tkinter import *
+import{n as e,t}from"./ProjectShell-BdUgv56J.js";import{C as n,S as r,_ as i,a,c as o,d as s,h as c,i as l,m as u,o as d,t as f,u as p,v as m,y as h}from"./index-aCTjt05S.js";import{t as g}from"./ProjectCard-BrmUmJyy.js";var _=`/assets/calculator-C-5QCe61.png`,v={name:`Calculator`,components:{CodeBlock:e,ProjectShell:t},data(){return{calculator:`from tkinter import *
 
 class Calculator(Frame):
     def __init__(self):
