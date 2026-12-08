@@ -53,10 +53,10 @@
             </p>
             <h4 class="cyan-text mt-lg">TECHNICAL SKILLS</h4>
             <ul>
-                <li><b>Languages:</b> TypeScript, JavaScript (ES6+), Python, SQL, C#, HTML, CSS/SCSS</li>
+                <li><b>Languages:</b> TypeScript, JavaScript (ES6+), Python, SQL, Go, C#, HTML, CSS/SCSS</li>
                 <li>
-                    <b>Frontend &amp; Mobile:</b> React Native (Expo), Angular 19 (RxJS, Signals), Vue 2/3, Web
-                    Components (Stencil, Lit), Storybook, AG Grid Enterprise, Tailwind
+                    <b>Frontend &amp; Mobile:</b> React Native (Expo), Angular 19+ (RxJS, Signals), Vue 2/3, Nuxt 4,
+                    PWAs, Web Components (Stencil, Lit), Storybook, AG Grid Enterprise, Tailwind
                 </li>
                 <li>
                     <b>Backend &amp; APIs:</b> Node.js, NestJS, Python (FastAPI), REST API design, SSE, microservices,
@@ -64,16 +64,18 @@
                 </li>
                 <li>
                     <b>Data &amp; Cloud:</b> PostgreSQL (Row-Level Security), Supabase/PostGIS, SQLite, Power BI
-                    Embedded, Azure, Mapbox
+                    Embedded, Azure, Cloudflare, Vercel, Mapbox, Sanity CMS
                 </li>
-                <li><b>Testing:</b> Jest, Vitest, Cypress, Jasmine/Karma, Pact, Vue Test Utils, TDD</li>
                 <li>
-                    <b>Tooling &amp; CI/CD:</b> pnpm, npm publishing, Changesets, GitLab CI/CD, Docker,
+                    <b>Testing:</b> Jest, Vitest, Playwright, Cypress, Jasmine/Karma, pgTAP, Pact, Vue Test Utils, TDD
+                </li>
+                <li>
+                    <b>Tooling &amp; CI/CD:</b> pnpm, npm publishing, Changesets, GitLab CI/CD, GitHub Actions, Docker,
                     ESLint/Stylelint, Husky, Git
                 </li>
                 <li>
-                    <b>AI-Assisted Development:</b> Claude Code, GitHub Copilot, Anthropic API, LangGraph, MCP, LLM eval
-                    harnesses, human-in-the-loop
+                    <b>AI-Assisted Development:</b> Claude Code, GitHub Copilot, Anthropic API, LangGraph, MCP servers,
+                    LLM eval harnesses, human-in-the-loop
                 </li>
             </ul>
             <h4 class="cyan-text mt-lg">PROFESSIONAL EXPERIENCE</h4>
@@ -151,23 +153,42 @@
             </p>
             <ul>
                 <li>
-                    A multi-tenant React Native (Expo, TypeScript) app owned end to end, from design to deployment, and
-                    used by real artists and vendors: barcode-scan inventory, Stripe Connect checkout, and Supabase
-                    Postgres with row-level security.
+                    A multi-tenant React Native (Expo, TypeScript) app, shipped to the web, owned end to end from design
+                    to deployment and used by real artists and vendors: camera barcode-scan inventory, Stripe Connect
+                    checkout and Stripe Billing subscriptions, and Supabase Postgres with row-level tenant isolation.
+                    Backed by 128 Jest unit tests plus Playwright UI checks.
                 </li>
             </ul>
             <p class="mb-xs">
                 <b>MFP Design System</b> —
+                <a href="https://melissapula.github.io/design-system/" target="_blank" rel="noopener">live docs</a>
+                &middot;
                 <a href="https://github.com/melissapula/design-system" target="_blank" rel="noopener"
                     >github.com/melissapula/design-system</a
                 >
             </p>
             <ul>
                 <li>
-                    A published Lit-based web components monorepo: 23 npm packages under
-                    <code>@mfp-design-system/*</code> and 233 releases via Changesets. Token-driven theming via CSS
-                    custom properties supports six per-app brand themes and is consumed live by this portfolio's navbar,
-                    footer, layout, cards, buttons, accordion, badges, spinner, select, and theme switcher.
+                    A published Lit-based web components monorepo: 31 npm packages under
+                    <code>@mfp-design-system/*</code>, including React and Angular wrappers, and 363 releases via
+                    Changesets, with documentation deployed to GitHub Pages. Form controls participate in native forms.
+                    Token-driven theming via CSS custom properties supports six per-app brand themes plus a stackable
+                    dark mode, and is consumed live by this portfolio's navbar, footer, layout, cards, buttons,
+                    accordion, badges, spinner, select, and theme switcher.
+                </li>
+            </ul>
+            <p class="mb-xs">
+                <b>ChoreQuest</b> —
+                <a href="https://chore-app-delta.vercel.app" target="_blank" rel="noopener"
+                    >chore-app-delta.vercel.app</a
+                >
+            </p>
+            <ul>
+                <li>
+                    A multi-household family chore tracker: kids claim, start, and submit paid chores for parent
+                    approval, with required chores gating the weekly payout. NestJS 11 API with scheduled jobs and web
+                    push, a Nuxt 4 PWA built on my design system, and Supabase Postgres with row-level security,
+                    verified by 344 pgTAP assertions and end-to-end suites in GitHub Actions CI.
                 </li>
             </ul>
             <p class="mb-xs">
@@ -180,8 +201,35 @@
                 <li>
                     An agentic lesson generator for the Modern Classrooms self-paced instructional model. A LangGraph +
                     Claude pipeline drafts a lesson and mastery check, self-evaluates against a rubric, then pauses for
-                    teacher approval before anything is finalized. Built with Python, FastAPI, Pydantic, and a pinned
+                    teacher approval before anything is finalized, with a bounded self-revision loop and SQLite
+                    checkpointing so a paused run survives a restart. Built with Python, FastAPI, Pydantic, and a pinned
                     eval harness, with an Angular frontend over SSE.
+                </li>
+            </ul>
+            <p class="mb-xs">
+                <b>QTI Delivery API</b> —
+                <a href="https://github.com/melissapula/qti-delivery" target="_blank" rel="noopener"
+                    >github.com/melissapula/qti-delivery</a
+                >
+            </p>
+            <ul>
+                <li>
+                    An assessment delivery service in Go using only the standard library, implementing a subset of IMS
+                    QTI 3.0: parses choice and text-entry items, serves answer-free candidate views, and scores with
+                    match_correct and map_response. Concurrency-safe session store, 67 test functions, and CI on GitHub
+                    Actions.
+                </li>
+            </ul>
+            <p class="mb-xs">
+                <b>VA Resources MCP Server</b> —
+                <a href="https://github.com/melissapula/va-resources-mcp" target="_blank" rel="noopener"
+                    >github.com/melissapula/va-resources-mcp</a
+                >
+            </p>
+            <ul>
+                <li>
+                    A Python MCP server that lets AI agents find VA facilities from public federal data, combining the
+                    US Census Geocoder and the VA Lighthouse Facilities API, with 44 pytest tests.
                 </li>
             </ul>
             <p class="mb-xs">
@@ -190,9 +238,10 @@
             </p>
             <ul>
                 <li>
-                    A for-sale-by-owner real estate platform built solo on Nuxt 4, NestJS, Supabase (PostGIS), and
-                    Mapbox, deployed on Cloudflare Pages, with a custom comparable-sales engine built on public
-                    geospatial data.
+                    A nationwide for-sale-by-owner real estate platform built on Nuxt 4, Supabase (PostGIS), and Mapbox,
+                    deployed on Cloudflare Pages: map search, structured offers, buyer/seller messaging, a ZIP-level
+                    market snapshot from Zillow ZHVI data, and a Dream Home Finder that match-scores listings, with
+                    database and route tests in CI.
                 </li>
             </ul>
             <p class="mb-xs">
@@ -207,13 +256,14 @@
                 </li>
             </ul>
             <p class="mb-xs">
-                <b>MFP Studios</b> —
+                <b>Four Seasons Studio</b> —
                 <a href="https://fourseasonsstudio.com" target="_blank" rel="noopener">fourseasonsstudio.com</a>
             </p>
             <ul>
                 <li>
-                    A full-stack artist portfolio and e-commerce storefront on Nuxt 4, Sanity CMS, Stripe, and
-                    Cloudinary, built so a non-technical artist can manage their own catalog independently.
+                    A full-stack artist portfolio and e-commerce storefront on Nuxt 4, Sanity CMS, Stripe, and Resend,
+                    deployed on Cloudflare, built so a non-technical artist can manage their own catalog: a Stripe
+                    webhook marks a painting sold and sends confirmation emails.
                 </li>
             </ul>
             <p class="mb-xs">
@@ -224,8 +274,8 @@
             </p>
             <ul>
                 <li>
-                    A framework-agnostic TypeScript package of 32+ LGBTQ+ pride-flag CSS loading spinners, distributed
-                    via npm with full type definitions.
+                    A zero-dependency, framework-agnostic TypeScript loading spinner that cycles through 33 LGBTQ+ pride
+                    flags, distributed via npm with full type definitions.
                 </li>
             </ul>
             <h4 class="cyan-text mt-lg">CERTIFICATIONS</h4>

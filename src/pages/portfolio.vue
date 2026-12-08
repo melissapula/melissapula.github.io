@@ -4,11 +4,13 @@
             <h2 class="page-heading text-center mb-lg">Projects</h2>
             <div class="cards-grid">
                 <ProjectCard
-                    href="https://github.com/melissapula/design-system"
+                    href="https://melissapula.github.io/design-system/"
+                    secondary-href="https://github.com/melissapula/design-system"
+                    secondary-cta-text="View on GitHub"
                     title="MFP Design System"
                     description="A monorepo of framework-agnostic web components built with Lit and published to npm under @mfp-design-system/*. Token-driven theming via CSS custom properties, Changesets-managed semver releases, full TypeScript types — and consumed live by this portfolio (navbar, footer, buttons, cards, badges, spinner, select, accordion, and the theme switcher above are all from it)."
                     :tags="['Lit', 'Web Components', 'TypeScript', 'Changesets']"
-                    cta-text="View on GitHub"
+                    cta-text="View Live Docs"
                 >
                     <template #preview>
                         <div class="project-preview ds-preview">

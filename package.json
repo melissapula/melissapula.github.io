@@ -24,7 +24,7 @@
         "@mfp-design-system/input": "^7.0.0",
         "@mfp-design-system/layout": "^1.0.0",
         "@mfp-design-system/nav": "^5.0.0",
-        "@mfp-design-system/select": "^7.0.0",
+        "@mfp-design-system/select": "^7.0.5",
         "@mfp-design-system/spinner": "^5.0.0",
         "@mfp-design-system/tokens": "^1.2.0",
         "highlight.js": "^11.11.1",
