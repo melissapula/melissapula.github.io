@@ -8,7 +8,7 @@
                     secondary-href="https://github.com/melissapula/design-system"
                     secondary-cta-text="View on GitHub"
                     title="MFP Design System"
-                    description="A monorepo of 25 framework-agnostic web components built with Lit and published to npm under @mfp-design-system/*, with generated React wrappers and Angular wrappers that plug into Angular forms. Seven named themes plus a stackable dark mode via CSS custom properties, Changesets-managed semver releases, full TypeScript types — and consumed live by this portfolio (navbar, footer, buttons, cards, badges, inputs, spinner, select, accordion, layout, and the theme switcher above are all from it)."
+                    description="A monorepo of 25 framework-agnostic web components built with Lit and published to npm under @mfp-design-system/*, with generated React wrappers and Angular wrappers that plug into Angular forms. Twenty-one named themes (six per-app brand themes and fifteen character themes) plus a stackable dark mode via CSS custom properties, Changesets-managed semver releases, full TypeScript types — and consumed live by this portfolio (navbar, footer, buttons, cards, badges, inputs, spinner, select, accordion, layout, and the theme switcher above are all from it)."
                     :tags="['Lit', 'Web Components', 'TypeScript', 'React', 'Angular', 'Changesets']"
                     cta-text="View Live Docs"
                 >

@@ -23,7 +23,9 @@
                         :value="activeTheme"
                         @change="onThemeChange"
                     >
-                        <option v-for="(t, key) in themes" :key="key" :value="key">{{ t.label }}</option>
+                        <optgroup v-for="group in themeGroups" :key="group.label" :label="group.label">
+                            <option v-for="(t, key) in group.themes" :key="key" :value="key">{{ t.label }}</option>
+                        </optgroup>
                     </mfp-select>
                 </label>
             </div>
@@ -63,14 +65,14 @@
 </template>
 
 <script>
-    import { THEMES, getActiveTheme, setTheme } from './themeManager';
+    import { THEME_GROUPS, getActiveTheme, setTheme } from './themeManager';
 
     export default {
         name: 'App',
         data() {
             return {
                 currentYear: new Date().getFullYear(),
-                themes: THEMES,
+                themeGroups: THEME_GROUPS,
                 activeTheme: getActiveTheme(),
                 navLinks: [
                     { to: '/', label: 'Home' },
