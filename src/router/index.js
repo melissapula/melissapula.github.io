@@ -56,7 +56,13 @@ const SITE_NAME = 'Melissa Freundschuh-Pula';
 
 const router = createRouter({
     history: createWebHashHistory(),
-    routes
+    routes,
+    // Opening a project keeps the page's scroll position by default, which
+    // lands mid-page with the back button out of view. Start at the top,
+    // and restore the old position on browser back and forward.
+    scrollBehavior(to, from, savedPosition) {
+        return savedPosition ?? { top: 0 };
+    }
 });
 
 router.afterEach((to) => {

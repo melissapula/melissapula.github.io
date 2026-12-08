@@ -423,27 +423,39 @@
         letter-spacing: 0.5px;
     }
     .project-view {
-        padding-top: 88px;
+        padding-top: 16px;
     }
     .project-view--fitness {
         background-color: #f8f9fa;
     }
     .project-view--blockly {
         background-color: #0f172a;
-        padding-top: 72px;
-    }
-    .project-view--blockly :deep(.blockly-layout) {
-        height: calc(100vh - var(--site-nav-height, 56px) - 72px - var(--site-footer-height, 64px));
     }
     .project-view--painting {
-        padding-top: 0;
         background-color: #000;
     }
+    /*
+     * Blockly and the painting fill the space between the nav and the footer.
+     * A flex column lets them take what is left under the back button
+     * instead of overflowing by the button's height.
+     */
+    .project-view--blockly,
+    .project-view--painting {
+        display: flex;
+        flex-direction: column;
+        height: calc(100vh - var(--site-nav-height, 56px) - var(--site-footer-height, 64px));
+        box-sizing: border-box;
+    }
+    .project-view--blockly :deep(.blockly-layout),
+    .project-view--painting :deep(.painting-frame) {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+    }
     .back-button {
-        position: fixed;
-        top: calc(var(--site-nav-height, 56px) + 16px);
-        left: 16px;
-        z-index: 100;
+        display: inline-block;
+        align-self: flex-start;
+        margin: 0 0 16px 16px;
     }
     .back-button::part(button) {
         box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
